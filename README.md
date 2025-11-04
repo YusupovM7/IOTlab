@@ -1,6 +1,6 @@
-# IoT 2025 - Lab 3 Template
+# IoT 2025 - Lab 4 Template
 
-# Lab 3 - ESP32 + MQTT + ArduinoJson
+# Lab 3 - ESP32 + Blynk Service
 
 You need to finish following exercises
 
