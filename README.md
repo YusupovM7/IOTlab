@@ -1,6 +1,6 @@
 # IoT 2025 - Lab 4 Template
 
-# Lab 3 - ESP32 + Blynk Service
+# Lab 4 - ESP32 + Blynk Service
 
 You need to finish following exercises
 
