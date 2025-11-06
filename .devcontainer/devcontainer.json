@@ -1,0 +1,19 @@
+{
+  "name": "ESP32 + Wokwi (Codespace)",
+  "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "platformio.platformio-ide",
+        "wokwi.wokwi-vscode",
+        "ms-vscode.cpptools",
+        "ms-python.python",
+        "ms-vscode.vscode-serial-monitor"
+      ]
+    }
+  },
+  "containerEnv": {
+    "PATH": "/home/vscode/.local/bin:${PATH}"
+  },
+  "postCreateCommand": "bash ./scripts/setup_codespace.sh"
+}
