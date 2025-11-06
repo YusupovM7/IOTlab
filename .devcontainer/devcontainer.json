@@ -1,13 +1,13 @@
 {
   "name": "ESP32 + Wokwi (Codespace)",
-  "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu",
+  "image": "mcr.microsoft.com/vscode/devcontainers/base:0-ubuntu-22.04",
   "customizations": {
     "vscode": {
       "extensions": [
-        "platformio.platformio-ide",
-        "wokwi.wokwi-vscode",
         "ms-vscode.cpptools",
         "ms-python.python",
+        "platformio.platformio-ide",
+        "wokwi.wokwi-vscode",
         "ms-vscode.vscode-serial-monitor"
       ]
     }
