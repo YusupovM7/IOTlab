@@ -9,11 +9,15 @@
         "platformio.platformio-ide",
         "wokwi.wokwi-vscode",
         "ms-vscode.vscode-serial-monitor"
-      ]
+      ],
+      "settings": {
+        "security.workspace.trust.enabled": false,
+        "security.workspace.trust.startupPrompt": "never"
+      }
     }
   },
   "containerEnv": {
     "PATH": "/home/vscode/.local/bin:${PATH}"
   },
-  "postCreateCommand": "bash ./scripts/setup_codespace.sh"
+  "postCreateCommand": "chmod +x ./scripts/setup_codespace.sh || true && bash ./scripts/setup_codespace.sh"
 }
