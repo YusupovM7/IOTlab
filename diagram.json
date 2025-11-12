@@ -89,6 +89,15 @@
       "top": 160,
       "left": 226.4,
       "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-servo", "id": "servo1", "top": 284.2, "left": 49, "rotate": 90, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 288,
+      "left": 0,
+      "rotate": 180,
+      "attrs": { "volume": "0.1" }
     }
   ],
   "connections": [
@@ -116,7 +125,12 @@
     [ "ldr1:VCC", "esp:3V3", "magenta", [ "v-28.8", "h-201.6" ] ],
     [ "ldr1:GND", "esp:GND.2", "black", [ "v-38.4", "h-115.6" ] ],
     [ "ldr1:AO", "esp:33", "cyan", [ "v-48", "h-259.9", "v134.4" ] ],
-    [ "esp:25", "r5:2", "#8f4814", [ "v0", "h-28.65", "v134.4" ] ]
+    [ "esp:25", "r5:2", "#8f4814", [ "v0", "h-28.65", "v134.4" ] ],
+    [ "servo1:GND", "lcd1:GND", "black", [ "v0" ] ],
+    [ "servo1:V+", "lcd1:VCC", "red", [ "v0" ] ],
+    [ "esp:5", "servo1:PWM", "limegreen", [ "h48", "v115.2", "h-48" ] ],
+    [ "bz1:1", "lcd1:GND", "black", [ "v-9.6", "h19.2", "v-67.2" ] ],
+    [ "esp:32", "bz1:2", "green", [ "h-9.45", "v153.6", "h-38.4", "v9.6" ] ]
   ],
   "dependencies": {}
 }
